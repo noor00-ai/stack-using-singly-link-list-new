@@ -1,0 +1,1 @@
+# stack using singly link list new
